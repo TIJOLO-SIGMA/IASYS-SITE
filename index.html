@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>IASYS 🤖</title>
+
+<style>
+body {
+  font-family: Arial;
+  background-color: #0f172a;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+h1 {
+  color: #38bdf8;
+}
+
+input {
+  width: 80%;
+  padding: 10px;
+  font-size: 16px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #38bdf8;
+  border: none;
+  cursor: pointer;
+}
+
+#resposta {
+  margin-top: 20px;
+  font-size: 18px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>IASYS 🤖</h1>
+
+<p>Digite sua pergunta:</p>
+
+<input type="text" id="pergunta" placeholder="Escreva aqui...">
+
+<br><br>
+
+<button onclick="responder()">Enviar</button>
+
+<div id="resposta"></div>
+
+<script>
+function responder() {
+  var pergunta = document.getElementById("pergunta").value;
+
+  if (pergunta == "") {
+    document.getElementById("resposta").innerHTML =
+    "Digite alguma pergunta!";
+  } else {
+    document.getElementById("resposta").innerHTML =
+    "A IASYS ainda está sendo conectada 🤖...";
+  }
+}
+</script>
+
+</body>
+</html>
